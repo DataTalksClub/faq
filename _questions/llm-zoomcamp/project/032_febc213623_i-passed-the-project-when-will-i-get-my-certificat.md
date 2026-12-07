@@ -11,7 +11,7 @@ cohort.
 So if you passed an earlier attempt, wait until the remaining attempts are
 finished. You don't need to request the certificate. Before then, make sure the
 certificate name in your profile on the
-[course management platform](https://courses.datatalks.club/llm-zoomcamp-2026/)
+[course management platform](https://datatalks.club/courses/llm-zoomcamp)
 is the one you want printed.
 
 When your certificate is ready, you get an email. If you don't see it, check your

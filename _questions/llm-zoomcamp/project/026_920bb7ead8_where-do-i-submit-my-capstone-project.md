@@ -5,7 +5,7 @@ sort_order: 26
 ---
 
 On the current cohort's
-[course management platform](https://courses.datatalks.club/llm-zoomcamp-2026/).
+[course management platform](https://datatalks.club/courses/llm-zoomcamp).
 
 Project submission, and later the peer review, both happen there. Submission
 links from earlier cohorts point at closed forms - use the current cohort's

@@ -6,7 +6,7 @@ sort_order: 4
 
 Start with the [LLM Zoomcamp docs](/docs/courses/llm-zoomcamp/), the [general Zoomcamp logistics docs](/docs/courses/zoomcamp-logistics/), and the [LLM Zoomcamp GitHub repository](https://github.com/DataTalksClub/llm-zoomcamp).
 
-You can start whenever you want. The videos and GitHub materials are available, and the deadlines are listed in the [course management platform](https://courses.datatalks.club/llm-zoomcamp-2026/).
+You can start whenever you want. The videos and GitHub materials are available, and the deadlines are listed in the [course management platform](https://datatalks.club/courses/llm-zoomcamp).
 
 A typical workflow is:
 

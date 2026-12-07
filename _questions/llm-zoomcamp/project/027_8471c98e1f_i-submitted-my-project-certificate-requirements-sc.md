@@ -11,7 +11,7 @@ the peer-review window.
 
 You don't need to request anything or sign up for them. Once project submissions
 close, your review assignments appear automatically on the
-[course management platform](https://courses.datatalks.club/llm-zoomcamp-2026/),
+[course management platform](https://datatalks.club/courses/llm-zoomcamp),
 together with the peer-review deadline. You can't choose which projects you get.
 
 Your own score and the reviewers' feedback become visible only after the

@@ -4,4 +4,4 @@ question: How do I sign up?
 sort_order: 6
 ---
 
-In the course [GitHub repository](http://mlzoomcamp.com), there’s a link to sign up. Here it is: [courses.datatalks.club](https://courses.datatalks.club/register/ml-zoomcamp/)
+In the course [GitHub repository](http://mlzoomcamp.com), there’s a link to sign up. Here it is: [courses.datatalks.club](https://datatalks.club/courses/ml-zoomcamp)

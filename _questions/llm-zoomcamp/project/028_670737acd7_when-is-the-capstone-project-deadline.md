@@ -5,7 +5,7 @@ sort_order: 28
 ---
 
 The submission dates for the running cohort are on the
-[course management platform](https://courses.datatalks.club/llm-zoomcamp-2026/),
+[course management platform](https://datatalks.club/courses/llm-zoomcamp),
 next to the submission form.
 
 Check them there rather than on a past cohort's page: each cohort sets its own

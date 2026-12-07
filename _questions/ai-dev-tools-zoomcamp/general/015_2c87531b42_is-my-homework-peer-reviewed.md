@@ -5,4 +5,4 @@ sort_order: 15
 ---
 
 No, peer reviews are only for projects. Homework is scored on the
-[course management platform](https://courses.datatalks.club/ai-dev-tools-2026/).
+[course management platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp).

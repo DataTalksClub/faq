@@ -9,5 +9,5 @@ You can still do the homework after the deadline to test yourself, but you can't
 submit it once the form is closed.
 
 There's no reference solution, but after the homework is scored, the
-[course management platform](https://courses.datatalks.club/ai-dev-tools-2026/)
+[course management platform](https://datatalks.club/courses/ai-dev-tools-zoomcamp)
 shows the correct answers, so compare yours with them.
