@@ -1,6 +1,6 @@
 ---
 id: 52217fc51b
-question: 'Course: I have registered for the Data Engineering Bootcamp. When can I
+question: 'Course: I have registered for the Data Engineering Zoomcamp. When can I
   expect to receive the confirmation email?'
 sort_order: 4
 ---

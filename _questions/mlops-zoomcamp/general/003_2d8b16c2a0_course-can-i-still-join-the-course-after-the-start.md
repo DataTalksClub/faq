@@ -4,6 +4,6 @@ question: Course - Can I still join the course after the start date?
 sort_order: 3
 ---
 
-Yes, even if you don't register, you're still eligible to submit the homeworks as long as the form is still open and accepting submissions.
+Yes. There is no live cohort in 2026, so there is no start date to miss: the course is available for self-paced study, and you can start any time from the [course repo](https://github.com/DataTalksClub/mlops-zoomcamp).
 
-Be aware, however, that there will be deadlines for turning in the final projects. So don't leave everything to the last minute.
+Homework and projects are scored, and certificates issued, only during a live cohort. [Register](https://datatalks.club/courses/register/mlops-zoomcamp/) to be notified if we run one again.
