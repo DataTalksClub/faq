@@ -1,7 +1,7 @@
 ---
 id: c2903069a0
 images:
-- description: 'image #1'
+- description: 'The Edit course profile button sits to the right of Course leaderboard.'
   id: image_1
   path: images/llm-zoomcamp/image_7ba0bc8e.png
 question: 'Leaderboard: I am not on the leaderboard / how do I know which one I am
