@@ -4,7 +4,7 @@ question: "How is the Standard capstone graded, and do I need all three media ty
 sort_order: 9
 ---
 
-The Standard rubric gives up to 22 points across 11 criteria.
+Standard projects can earn up to 22 points across 11 evaluation criteria.
 
 Standard calls for at least two GPU media models. Reviewers give no points for an omitted media type. You can still pass if you reach the required total with the media you generate.
 
