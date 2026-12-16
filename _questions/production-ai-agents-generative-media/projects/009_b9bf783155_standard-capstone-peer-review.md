@@ -4,4 +4,6 @@ question: "How is the Standard capstone graded, and do I need all three media ty
 sort_order: 9
 ---
 
-Peers score 11 criteria from 0 to 2, for a maximum of 22 points. The rubric scores image, audio, and video separately. You receive zero points for a media type you omit, and you can pass with fewer than three media types if you earn enough points and meet the other passing requirements. Standard still requires two GPU media models. [Peer-review rubric](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#peer-review-rubric)
+The Standard rubric gives up to 22 points across 11 criteria.
+
+Peers score each media type separately. Reviewers give zero points for each omitted media type. You can still pass with fewer than three types if you meet the passing requirements. Standard still requires two GPU media models. [Peer-review rubric](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#peer-review-rubric)
