@@ -14,6 +14,8 @@ You'll create a repo on GitHub, connect your local folder to it, push your code,
    git remote add origin https://github.com/USERNAME/ai-dev-tools-zoomcamp.git
    git remote -v
    ```
+   If Git reports `error: remote origin already exists`, run `git remote -v` to check where `origin` points. If it already points to your homework repository, continue to the next step. Otherwise, update it with `git remote set-url origin https://github.com/USERNAME/ai-dev-tools-zoomcamp.git`, replacing `USERNAME` with your GitHub username.
+
 4. Add and commit your files:
    ```
    git add .
