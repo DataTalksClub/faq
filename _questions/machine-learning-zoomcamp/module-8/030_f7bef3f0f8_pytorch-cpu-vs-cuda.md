@@ -4,7 +4,7 @@ question: "How do I install CPU PyTorch wheels and use them from the right Pytho
 sort_order: 30
 ---
 
-For Homework 8, use the CPU setup from the assignment. Run the installer and your training script with the same Python environment. For example, from the course folder, activate the homework environment and run the following.
+The CPU build is enough for Homework 8. Choose a CUDA build for a separate experiment only if you intend to use a supported NVIDIA GPU. Run the installer and your training script with the same Python environment. For example, from the course folder, activate the homework environment and run the following.
 
 ```bash
 python -m pip install -r requirements-cpu.txt
