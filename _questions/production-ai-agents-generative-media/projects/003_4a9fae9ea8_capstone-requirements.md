@@ -1,0 +1,9 @@
+---
+id: 4a9fae9ea8
+question: "What does the capstone need and when is it due?"
+sort_order: 3
+---
+
+For Standard, build a working agent with at least two tools and two GPU media models. Run it on Nebius Serverless AI, save generated assets to object storage, and publish the source code. Show an async batch run, quality evaluation, traces, an SLO, cost per asset, and evidence that an interrupted run resumes without repeating completed work.
+
+Submit by 15 January 2027 for Attempt 1 or 29 January 2027 for Attempt 2. See the [submission and peer-review dates](https://datatalks.club/courses/production-ai-agents-generative-media/2026/project-guide) and [full Standard requirements](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md#standard-requirements).

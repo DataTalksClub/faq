@@ -8,5 +8,8 @@ sections:
     name: "Cost and GPUs"
     comment: "Course cost, GPU credits through the Nebius AI Builder Program, billing beyond credits, own GPU access."
   - id: course-work
-    name: "Homework and Capstone"
-    comment: "What you build, homework deadlines, capstone requirements and dates."
+    name: "Homework"
+    comment: "Course exercises, homework deadlines, and submissions."
+  - id: projects
+    name: "Project"
+    comment: "Capstone ideas, optional proposal, tracks, GPU requirements, peer review, and submission."
