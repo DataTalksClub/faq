@@ -1,15 +1,14 @@
 ---
 id: f7bef3f0f8
-question: Should I install the CUDA build of PyTorch, or is CPU-only enough?
+question: "How do I install CPU PyTorch wheels and use them from the right Python environment?"
 sort_order: 30
 ---
 
-For learning and the homework, the CPU-only build is fine and much smaller (~200 MB vs ~2 GB).
+For Homework 8, use the CPU setup from the assignment. Run the installer and your training script with the same Python environment. For example, from the course folder, activate the homework environment and run the following.
 
 ```bash
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-# or
-uv add torch torchvision --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements-cpu.txt
+python -c "import sys, torch; print(sys.executable); print(torch.__version__)"
 ```
 
-You only need the CUDA build if you have an NVIDIA GPU on the same machine. Otherwise, train on Google Colab (free GPU runtimes) and keep your local install CPU-only.
+In a notebook, select the same interpreter as the kernel. If `uv pip install` fails to find the required `+cpu` wheel, use the pip command above. You can also configure uv to use the PyTorch CPU index explicitly. Avoid loosening index rules for unrelated packages. See [uv's PyTorch guide](https://docs.astral.sh/uv/guides/integration/pytorch/) and [PyTorch's CPU installation selector](https://pytorch.org/get-started/locally/).
