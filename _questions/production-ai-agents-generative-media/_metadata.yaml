@@ -1,5 +1,6 @@
 course: production-ai-agents-generative-media
 course_name: "Production AI Agents for Generative Media"
+slack_channel: course-ai-mediagen
 sections:
   - id: general
     name: "General Course-Related Questions"

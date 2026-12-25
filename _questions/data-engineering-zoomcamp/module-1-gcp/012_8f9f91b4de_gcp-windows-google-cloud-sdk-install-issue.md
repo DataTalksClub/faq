@@ -21,4 +21,4 @@ Try these steps:
 3. Run `gcloud init` to set up your project.
 4. Execute `gcloud auth application-default login`.
 
-For detailed instructions, refer to the following guide: [Windows SDK Installation Guide](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/week_1_basics_n_setup/1_terraform_gcp/windows.md)
+For detailed instructions, refer to the following guide: [Windows SDK Installation Guide](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/cohorts/2026/01-docker-terraform/terraform/windows.md)

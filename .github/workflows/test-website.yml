@@ -7,13 +7,31 @@ on:
     paths:
       - 'website/**'
       - '_questions/**'
+      - 'scripts/check_de_course_links.py'
+      - '.github/workflows/test-website.yml'
   pull_request:
     branches: [ main ]
     paths:
       - 'website/**'
       - '_questions/**'
+      - 'scripts/check_de_course_links.py'
+      - '.github/workflows/test-website.yml'
 
 jobs:
+  de-course-links:
+    name: Check DE course links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - uses: astral-sh/setup-uv@v4
+
+      - run: uv run --no-project python scripts/check_de_course_links.py
+
   unit-tests:
     runs-on: ubuntu-latest
     steps:

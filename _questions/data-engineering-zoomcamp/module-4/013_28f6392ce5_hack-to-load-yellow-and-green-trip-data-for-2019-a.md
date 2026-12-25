@@ -4,7 +4,7 @@ question: Hack to load yellow and green trip data for 2019 and 2020
 sort_order: 13
 ---
 
-I initially followed [this script](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/03-data-warehouse/extras/web_to_gcs.py) but it was taking too long for the yellow trip data. When I downloaded and uploaded the Parquet files directly to GCS, it worked, but there was a schema inconsistency issue when creating the BigQuery table.
+I initially followed [this script](https://github.com/DataTalksClub/data-engineering-zoomcamp/blob/main/cohorts/2026/03-data-warehouse/extras/web_to_gcs.py) but it was taking too long for the yellow trip data. When I downloaded and uploaded the Parquet files directly to GCS, it worked, but there was a schema inconsistency issue when creating the BigQuery table.
 
 I found another solution shared on YouTube, which was suggested by Victoria. You can watch it here:
 
